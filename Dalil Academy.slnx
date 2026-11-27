@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Readme/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Dalil Academy.core/Dalil Academy.Core.csproj" Id="9c427fe1-746d-46dc-a2dc-57c1bd15031f" />
+  <Project Path="Dalil Academy.Infra/Dalil Academy.Infra.csproj" Id="23f719b0-d976-4cf5-9060-6686d370271b" />
+  <Project Path="Dalil AcademyApi/Dalil Academy.API.csproj" />
+</Solution>
